@@ -1,55 +1,74 @@
 (() => {
   'use strict';
 
-  const root = document.documentElement;
-  const themeButton = document.querySelector('[data-theme-toggle]');
-  const menuButton = document.querySelector('[data-menu-toggle]');
-  const nav = document.getElementById('primary-nav');
-  const navLinks = [...document.querySelectorAll('.primary-nav a')];
+  const toggle = document.getElementById('nav-toggle');
+  const menuLabel = document.querySelector('.mobile-menu-btn');
+  const nav = document.getElementById('primary-navigation');
+  const navLinks = [...document.querySelectorAll('#primary-navigation a')];
 
-  const getStoredTheme = () => {
-    try { return localStorage.getItem('cyoria-client-theme'); }
-    catch (_) { return null; }
+  const syncMenuState = () => {
+    const open = Boolean(toggle?.checked);
+    menuLabel?.setAttribute('aria-expanded', String(open));
+    menuLabel?.setAttribute('aria-label', open ? 'ปิดเมนู' : 'เปิดเมนู');
   };
 
-  const setTheme = (theme) => {
-    root.dataset.theme = theme;
-    try { localStorage.setItem('cyoria-client-theme', theme); } catch (_) {}
-    themeButton?.setAttribute('aria-label', theme === 'dark' ? 'เปลี่ยนเป็นธีมสว่าง' : 'เปลี่ยนเป็นธีมมืด');
-  };
+  toggle?.addEventListener('change', syncMenuState);
 
-  if (!getStoredTheme()) {
-    const prefersLight = window.matchMedia?.('(prefers-color-scheme: light)').matches;
-    setTheme(prefersLight ? 'light' : 'dark');
-  } else {
-    themeButton?.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'เปลี่ยนเป็นธีมสว่าง' : 'เปลี่ยนเป็นธีมมืด');
-  }
-
-  themeButton?.addEventListener('click', () => {
-    setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  menuLabel?.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    if (toggle) toggle.checked = !toggle.checked;
+    syncMenuState();
   });
 
   const closeMenu = () => {
-    nav?.classList.remove('is-open');
-    menuButton?.setAttribute('aria-expanded', 'false');
-    menuButton?.setAttribute('aria-label', 'เปิดเมนู');
+    if (toggle) toggle.checked = false;
+    syncMenuState();
   };
-
-  menuButton?.addEventListener('click', () => {
-    const open = menuButton.getAttribute('aria-expanded') !== 'true';
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? 'ปิดเมนู' : 'เปิดเมนู');
-    nav?.classList.toggle('is-open', open);
-  });
 
   navLinks.forEach(link => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') closeMenu();
   });
   document.addEventListener('click', event => {
-    if (!nav?.classList.contains('is-open')) return;
-    if (nav.contains(event.target) || menuButton?.contains(event.target)) return;
+    if (!toggle?.checked) return;
+    if (nav?.contains(event.target) || menuLabel?.contains(event.target)) return;
     closeMenu();
+  });
+
+  document.querySelectorAll('[data-copy-value]').forEach(button => {
+    button.addEventListener('click', async () => {
+      const value = button.getAttribute('data-copy-value') || '';
+      const label = button.querySelector('[data-copy-label]');
+      if (!value || button.dataset.copying === 'true') return;
+      button.dataset.copying = 'true';
+
+      let copied = false;
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(value);
+          copied = true;
+        }
+      } catch (_) {}
+
+      if (!copied) {
+        const field = document.createElement('textarea');
+        field.value = value;
+        field.setAttribute('readonly', '');
+        field.style.position = 'fixed';
+        field.style.left = '-9999px';
+        document.body.appendChild(field);
+        field.select();
+        try { copied = document.execCommand('copy'); } catch (_) {}
+        field.remove();
+      }
+
+      if (label) label.textContent = copied ? 'คัดลอกแล้ว' : 'คัดลอกไม่สำเร็จ';
+      window.setTimeout(() => {
+        if (label) label.textContent = 'คัดลอก';
+        delete button.dataset.copying;
+      }, 1800);
+    });
   });
 
   if ('IntersectionObserver' in window) {
@@ -59,10 +78,14 @@
         if (!entry.isIntersecting) return;
         navLinks.forEach(link => {
           const active = link.getAttribute('href') === '#' + entry.target.id;
-          link.classList.toggle('is-active', active);
+          link.classList.toggle('active', active);
+          if (active) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
         });
       });
     }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
     sections.forEach(section => observer.observe(section));
   }
+
+  syncMenuState();
 })();
