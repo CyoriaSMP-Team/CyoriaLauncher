@@ -1,239 +1,52 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0c0e">
-  <meta name="description" content="CyoriaLauncher คือโปรเจกต์ Minecraft Launcher สำหรับ Desktop และ Android ภายใต้ CyoriaSMP พัฒนาใน Workspace เดียว">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e"><meta name="description" content="Minecraft Launcher สำหรับ Desktop และ Android พัฒนาโดย CyoriaSMP Team">
   <link rel="canonical" href="https://client.cyoriasmp.com/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="CyoriaLauncher — CyoriaSMP Client Project">
-  <meta property="og:description" content="Minecraft Launcher สำหรับ Desktop และ Android พัฒนาโดย CyoriaSMP Team">
-  <meta property="og:url" content="https://client.cyoriasmp.com/">
-  <meta property="og:image" content="https://cyoriasmp.com/Cyoria_SMP_og.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CyoriaLauncher — CyoriaSMP Client Project">
-  <meta name="twitter:description" content="Minecraft Launcher สำหรับ Desktop และ Android พัฒนาโดย CyoriaSMP Team">
-  <meta name="twitter:image" content="https://cyoriasmp.com/Cyoria_SMP_og.webp">
+  <meta property="og:type" content="website"><meta property="og:title" content="CyoriaLauncher — CyoriaSMP Client Project"><meta property="og:description" content="Minecraft Launcher สำหรับ Desktop และ Android พัฒนาโดย CyoriaSMP Team">
+  <meta property="og:url" content="https://client.cyoriasmp.com/"><meta property="og:image" content="https://cyoriasmp.com/Cyoria_SMP_og.webp">
   <title>CyoriaLauncher — CyoriaSMP Client Project</title>
-  <link rel="preload" as="image" href="https://cyoriasmp.com/Cyoria_SMP.webp" fetchpriority="high">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="https://cyoriasmp.com/Cyoria_SMP.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Roboto:wght@400..900&family=Roboto+Mono:wght@400..700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Roboto:wght@400..900&family=Roboto+Mono:wght@400..700&display=swap" rel="stylesheet"></noscript>
-
-  <!-- Reuse the live CyoriaSMP site stylesheets directly so this page follows the same design system. -->
-  <link rel="stylesheet" href="./cyoria-site.css?v=1">
-  <link rel="stylesheet" href="./cyoria-home.css?v=1">
+  <link rel="stylesheet" href="./cyoria-site.css?v=1"><link rel="stylesheet" href="./cyoria-home.css?v=1"><link rel="stylesheet" href="./client-pages.css?v=1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-  <link rel="icon" type="image/x-icon" href="https://cyoriasmp.com/favicon.ico">
-  <script src="./assets/site.js?v=2" defer></script>
-</head>
-<body class="home-page">
-  <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
-  <input type="checkbox" id="nav-toggle" class="nav-toggle-chk" style="display:none;">
-  <div class="background-effect"></div>
-
-  <header class="navbar">
-    <div class="nav-container">
-      <div class="nav-left">
-        <a href="#top" class="logo" aria-label="CyoriaSMP Client">
-          <img src="https://cyoriasmp.com/Cyoria_SMP.webp" alt="CyoriaSMP" width="44" height="44" style="object-fit:contain;border-radius:4px;">
-          CyoriaSMP
-        </a>
-        <nav class="nav-links" id="primary-navigation" aria-label="เมนูหลัก">
-          <a href="#top" class="active" aria-current="page"><i class="fa-solid fa-house" aria-hidden="true"></i> หน้าหลัก</a>
-          <a href="#overview"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> ภาพรวม</a>
-          <a href="#platforms"><i class="fa-solid fa-desktop" aria-hidden="true"></i> แพลตฟอร์ม</a>
-          <a href="#principles"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> แนวคิด</a>
-          <a href="#development"><i class="fa-solid fa-code" aria-hidden="true"></i> การพัฒนา</a>
-        </nav>
-        <div class="nav-actions-group">
-          <a href="#development" class="online-status"><span class="pulse" aria-hidden="true"></span> Client Project</a>
-          <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer" class="discord-btn"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
-        </div>
-      </div>
-      <div class="nav-right">
-        <label for="nav-toggle" class="mobile-menu-btn" role="button" tabindex="0" aria-controls="primary-navigation" aria-expanded="false" aria-label="เปิดเมนู" style="cursor:pointer;">&#9776;</label>
-      </div>
-    </div>
-  </header>
-
-  <main class="main-content cy-home" id="main-content">
-    <section class="cy-hero" id="top" aria-labelledby="home-heading">
-      <div class="cy-hero-copy">
-        <div class="cy-kicker"><span class="cy-kicker-mark"></span> CYORIASMP <span class="cy-kicker-separator">/</span> CLIENT PROJECT</div>
-        <h1 id="home-heading">Minecraft,<br><span>your way.</span></h1>
-        <p class="cy-hero-description">CyoriaLauncher คือพื้นที่พัฒนา Minecraft Launcher สำหรับ Desktop และ Android รวมทุกแพลตฟอร์มไว้ใน Workspace เดียว โดยยังคงพัฒนาและ Build แยกกันได้</p>
-        <div class="cy-hero-actions">
-          <a href="#platforms" class="cy-btn cy-btn-primary"><i class="fa-solid fa-compass" aria-hidden="true"></i> สำรวจแพลตฟอร์ม <i class="fa-solid fa-arrow-right cy-arrow" aria-hidden="true"></i></a>
-          <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" class="cy-btn cy-btn-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> ดู Source Code</a>
-        </div>
-        <div class="cy-hero-meta">
-          <span><strong>Desktop</strong> + <strong>Android</strong></span>
-          <span class="cy-meta-divider" aria-hidden="true"></span>
-          <span>One Workspace</span>
-          <span class="cy-meta-divider" aria-hidden="true"></span>
-          <span>Open Development</span>
-        </div>
-      </div>
-      <div class="cy-hero-art" aria-label="โลโก้ CyoriaSMP">
-        <div class="cy-hero-art-inner">
-          <img src="https://cyoriasmp.com/Cyoria_SMP.webp" alt="CyoriaSMP" width="320" height="320" fetchpriority="high" class="cy-hero-logo">
-        </div>
-        <div class="cy-art-caption"><span class="cy-art-signal"></span> CYORIASMP CLIENT <span>DESKTOP / ANDROID</span></div>
-      </div>
-    </section>
-
-    <div class="cy-highlights" aria-label="จุดเด่นของ CyoriaLauncher">
-      <div class="cy-highlight"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><div><strong>Unified Workspace</strong><span>รวม Desktop, Mobile และ Shared</span></div></div>
-      <div class="cy-highlight"><i class="fa-solid fa-laptop-mobile" aria-hidden="true"></i><div><strong>Multi-platform</strong><span>พัฒนาสำหรับ Desktop และ Android</span></div></div>
-      <div class="cy-highlight"><i class="fa-brands fa-github" aria-hidden="true"></i><div><strong>Open Development</strong><span>ติดตาม Source Code ได้โดยตรง</span></div></div>
-    </div>
-
-    <section class="cy-section cy-join" id="overview" aria-labelledby="overview-title">
-      <div class="cy-section-heading">
-        <div>
-          <span class="cy-eyebrow"><span class="cy-section-number">01</span> PROJECT OVERVIEW</span>
-          <h2 id="overview-title">หนึ่ง Workspace<br><span>หลายแพลตฟอร์ม</span></h2>
-          <p>โครงสร้างโปรเจกต์ถูกจัดให้อยู่ใน Repository เดียว แต่ละแพลตฟอร์มยังสามารถพัฒนา ทดสอบ และ Build แยกจากกันได้</p>
-        </div>
-        <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" class="cy-text-link" target="_blank" rel="noopener noreferrer">ดู Repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-      </div>
-      <div class="cy-join-layout">
-        <div class="cy-steps">
-          <div class="cy-step"><div class="cy-step-index">01</div><div><h3>Desktop</h3><p>โค้ดและ Runtime สำหรับ Launcher บนระบบปฏิบัติการเดสก์ท็อป อยู่ในโฟลเดอร์ <code>desktop/</code></p></div></div>
-          <div class="cy-step"><div class="cy-step-index">02</div><div><h3>Android</h3><p>แอป Launcher สำหรับอุปกรณ์ Android พัฒนาแยกในโฟลเดอร์ <code>mobile/</code></p></div></div>
-          <div class="cy-step"><div class="cy-step-index">03</div><div><h3>Shared</h3><p>พื้นที่สำหรับ Schema, contracts และข้อมูลที่ใช้ร่วมกัน อยู่ในโฟลเดอร์ <code>shared/</code></p></div></div>
-        </div>
-        <div class="cy-connect-card">
-          <div class="cy-connect-top">
-            <div class="cy-connect-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
-            <div><span class="cy-mini-label">PROJECT REPOSITORY</span><h3>CyoriaLauncher</h3></div>
-          </div>
-          <span class="cy-input-label">SOURCE CODE</span>
-          <div class="cy-address">
-            <code>CyoriaSMP-Team/CyoriaLauncher</code>
-            <button type="button" data-copy-value="https://github.com/CyoriaSMP-Team/CyoriaLauncher" aria-label="คัดลอก URL Repository"><i class="fa-regular fa-copy" aria-hidden="true"></i><span data-copy-label>คัดลอก</span></button>
-          </div>
-          <div class="cy-connect-bottom">
-            <div><span>Desktop</span><strong>In Development</strong></div>
-            <div><span>Android</span><strong>In Development</strong></div>
-          </div>
-          <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" class="cy-connect-rules" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> เปิดดูโครงสร้างโปรเจกต์ <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="cy-section cy-features" id="platforms" aria-labelledby="platforms-title">
-      <div class="cy-section-heading">
-        <div>
-          <span class="cy-eyebrow"><span class="cy-section-number">02</span> PLATFORMS</span>
-          <h2 id="platforms-title">เลือกแพลตฟอร์ม<br><span>ที่เหมาะกับคุณ</span></h2>
-          <p>ทั้งสองแพลตฟอร์มอยู่ระหว่างพัฒนา โดยจะประกาศความพร้อมและรายละเอียดการเผยแพร่ผ่านช่องทางของโปรเจกต์</p>
-        </div>
-      </div>
-      <div class="cy-feature-grid">
-        <article class="cy-feature-card">
-          <div class="cy-feature-visual"><i class="fa-solid fa-desktop" aria-hidden="true" style="font-size:38px;color:var(--accent-hover);"></i></div>
-          <div class="cy-feature-body"><span class="cy-feature-tag">01 / DESKTOP</span><h3>Desktop Launcher</h3><p>ประสบการณ์ Launcher สำหรับเดสก์ท็อป แยก Runtime และเครื่องมือ Build ตามแพลตฟอร์ม</p><span class="cy-feature-more">In Development <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></div>
-        </article>
-        <article class="cy-feature-card">
-          <div class="cy-feature-visual"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true" style="font-size:38px;color:var(--accent-hover);"></i></div>
-          <div class="cy-feature-body"><span class="cy-feature-tag">02 / ANDROID</span><h3>Android Launcher</h3><p>Launcher สำหรับอุปกรณ์ Android โดยใช้โครงสร้าง Mobile ที่แยกจาก Desktop</p><span class="cy-feature-more">In Development <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></div>
-        </article>
-        <article class="cy-feature-card">
-          <div class="cy-feature-visual"><i class="fa-solid fa-cubes" aria-hidden="true" style="font-size:38px;color:var(--accent-hover);"></i></div>
-          <div class="cy-feature-body"><span class="cy-feature-tag">03 / SHARED</span><h3>Shared Workspace</h3><p>เตรียมพื้นที่สำหรับ Schema และ contracts ที่ทั้ง Desktop และ Android สามารถนำไปใช้ร่วมกัน</p><span class="cy-feature-more">Project Structure <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="cy-section" id="principles" aria-labelledby="principles-title">
-      <div class="cy-section-heading">
-        <div>
-          <span class="cy-eyebrow"><span class="cy-section-number">03</span> DEVELOPMENT PRINCIPLES</span>
-          <h2 id="principles-title">ออกแบบเพื่อการพัฒนา<br><span>ที่ต่อยอดได้</span></h2>
-          <p>แยกส่วนให้ชัดเจน ลดการผูกติดระหว่างแพลตฟอร์ม และเปิดให้ตรวจสอบความคืบหน้าจาก Source Code ได้</p>
-        </div>
-      </div>
-      <div class="cy-feature-grid">
-        <article class="cy-feature-card">
-          <div class="cy-feature-visual"><i class="fa-solid fa-diagram-project" aria-hidden="true" style="font-size:38px;color:var(--accent-hover);"></i></div>
-          <div class="cy-feature-body"><span class="cy-feature-tag">ARCHITECTURE</span><h3>แยกตามแพลตฟอร์ม</h3><p>แต่ละแอปมีโครงสร้างการพัฒนาและ Build ของตัวเอง ไม่บังคับให้ใช้ Runtime เดียวกัน</p></div>
-        </article>
-        <article class="cy-feature-card">
-          <div class="cy-feature-visual"><i class="fa-solid fa-puzzle-piece" aria-hidden="true" style="font-size:38px;color:var(--accent-hover);"></i></div>
-          <div class="cy-feature-body"><span class="cy-feature-tag">SHARED CONTRACTS</span><h3>ใช้ข้อมูลร่วมกันเท่าที่จำเป็น</h3><p>จัดการ Schema และสัญญาข้อมูลร่วมไว้ในพื้นที่ Shared เพื่อให้ดูแลได้ง่าย</p></div>
-        </article>
-        <article class="cy-feature-card">
-          <div class="cy-feature-visual"><i class="fa-solid fa-code-commit" aria-hidden="true" style="font-size:38px;color:var(--accent-hover);"></i></div>
-          <div class="cy-feature-body"><span class="cy-feature-tag">OPEN DEVELOPMENT</span><h3>ตรวจสอบได้</h3><p>ติดตามการเปลี่ยนแปลง โครงสร้าง และประวัติการพัฒนาผ่าน Repository โดยตรง</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="cy-section" id="development" aria-labelledby="development-title">
-      <div class="cy-community">
-        <div class="cy-community-copy">
-          <span class="cy-eyebrow"><span class="cy-section-number">04</span> DEVELOPMENT STATUS</span>
-          <h2 id="development-title">ยังอยู่ระหว่างพัฒนา<br><span>และเดินหน้าต่อ</span></h2>
-          <p>เซิร์ฟเวอร์ Minecraft CyoriaSMP ปิดให้บริการแล้ว แต่โปรเจกต์ Client และ Launcher ยังคงพัฒนาต่อแยกจากบริการเซิร์ฟเวอร์ สามารถติดตามงานล่าสุดได้จาก GitHub</p>
-          <div class="cy-community-actions">
-            <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" class="cy-btn cy-btn-primary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> ติดตามการพัฒนา</a>
-            <a href="https://cyoriasmp.com/" class="cy-btn cy-btn-outline" target="_blank" rel="noopener noreferrer">เว็บไซต์ CyoriaSMP <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-          </div>
-        </div>
-        <div class="cy-community-symbol">
-          <img src="https://cyoriasmp.com/Cyoria_SMP.webp" alt="CyoriaSMP" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </section>
-
-    <section class="cy-section" id="faq" aria-labelledby="faq-title">
-      <div class="cy-section-heading">
-        <div>
-          <span class="cy-eyebrow"><span class="cy-section-number">05</span> FAQ</span>
-          <h2 id="faq-title">คำถามที่พบบ่อย</h2>
-        </div>
-      </div>
-      <div class="cy-faq-list">
-        <details><summary>CyoriaSMP Server ยังเปิดให้บริการอยู่ไหม?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>เซิร์ฟเวอร์ Minecraft CyoriaSMP ปิดให้บริการแล้ว ส่วน Client และ Launcher เป็นโปรเจกต์แยกที่ยังคงพัฒนาต่อ</p></details>
-        <details><summary>CyoriaLauncher รองรับแพลตฟอร์มอะไรบ้าง?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>โครงสร้างโปรเจกต์รองรับการพัฒนาสำหรับ Desktop และ Android โดยทั้งสองแพลตฟอร์มยังอยู่ระหว่างพัฒนา</p></details>
-        <details><summary>สามารถดาวน์โหลด Launcher ได้แล้วหรือยัง?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>ยังไม่มีการประกาศ Release สำหรับใช้งานทั่วไป สามารถติดตามสถานะและประกาศได้จาก <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer">GitHub Repository</a></p></details>
-        <details><summary>ติดตาม Source Code ได้จากที่ไหน?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p>ดูรายละเอียดและการเปลี่ยนแปลงได้ที่ <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer">CyoriaSMP-Team/CyoriaLauncher</a></p></details>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-info">
-        <h2>CyoriaSMP</h2>
-        <p>CyoriaLauncher — Minecraft Launcher project สำหรับ Desktop และ Android ภายใต้ CyoriaSMP Team แยกการพัฒนา Client ออกจากบริการ Minecraft Server</p>
-        <div class="home-footer-links">
-          <a href="https://cyoriasmp.com/" target="_blank" rel="noopener noreferrer">CyoriaSMP Website</a>
-          <a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="#development">Development Status</a>
-        </div>
-        <div class="social-links">
-          <a href="https://discord.cyoriasmp.com" target="_blank" rel="noopener noreferrer" aria-label="CyoriaSMP Discord"><i class="fa-brands fa-discord"></i></a>
-          <a href="https://github.com/CyoriaSMP-Team" target="_blank" rel="noopener noreferrer" aria-label="CyoriaSMP Team GitHub"><i class="fa-brands fa-github"></i></a>
-        </div>
-      </div>
-      <div class="server-ip">
-        <a class="ip-box" href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer" aria-label="เปิด GitHub Repository ของ CyoriaLauncher">
-          <i class="fa-brands fa-github" aria-hidden="true"></i>
-          <span style="text-align:left;">
-            <span style="display:block;font-family:monospace;font-size:1rem;font-weight:700;">CyoriaLauncher</span>
-            <span style="display:block;font-size:0.65rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;">Official Client Project</span>
-          </span>
-        </a>
-        <p class="copyright">© 2026 CyoriaSMP • <span>Cytech Team</span></p>
-        <p class="disclaimer">Minecraft is a trademark of Mojang Studios. This project is not affiliated with Mojang or Microsoft.</p>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+  <link rel="icon" href="https://cyoriasmp.com/favicon.ico"><script src="./assets/site.js?v=3" defer></script>
+</head> <body class="home-page" data-page="home">
+<a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a><input type="checkbox" id="nav-toggle" class="nav-toggle-chk" style="display:none;"><div class="background-effect"></div>
+<header class="navbar"><div class="nav-container"><div class="nav-left">
+<a href="index.html" class="logo" aria-label="CyoriaSMP Client"><img src="https://cyoriasmp.com/Cyoria_SMP.webp" alt="CyoriaSMP" width="44" height="44" style="object-fit:contain;border-radius:4px;">CyoriaSMP</a>
+<nav class="nav-links" id="primary-navigation" aria-label="เมนูหลัก">
+<a href="index.html" data-page="home" class="active" aria-current="page"><i class="fa-solid fa-house" aria-hidden="true"></i> หน้าหลัก</a>
+<a href="platforms.html" data-page="platforms" class="" ><i class="fa-solid fa-desktop" aria-hidden="true"></i> แพลตฟอร์ม</a>
+<a href="architecture.html" data-page="architecture" class="" ><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> โครงสร้าง</a>
+<a href="development.html" data-page="development" class="" ><i class="fa-solid fa-code" aria-hidden="true"></i> การพัฒนา</a>
+<a href="faq.html" data-page="faq" class="" ><i class="fa-solid fa-circle-question" aria-hidden="true"></i> FAQ</a>
+</nav><div class="nav-actions-group"><a href="development.html" class="online-status"><span class="pulse" aria-hidden="true"></span> Client Project</a><a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer" class="discord-btn"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
+</div><div class="nav-right"><label for="nav-toggle" class="mobile-menu-btn" role="button" tabindex="0" aria-controls="primary-navigation" aria-expanded="false" aria-label="เปิดเมนู" style="cursor:pointer;">&#9776;</label></div></div></header>
+<main class="main-content cy-home client-page-main" id="main-content">
+<section class="cy-hero" id="top" aria-labelledby="home-heading">
+<div class="cy-hero-copy"><div class="cy-kicker"><span class="cy-kicker-mark"></span> CYORIASMP <span class="cy-kicker-separator">/</span> CLIENT PROJECT</div>
+<h1 id="home-heading">Minecraft,<br><span>your way.</span></h1>
+<p class="cy-hero-description">โปรเจกต์ Launcher สำหรับ Desktop และ Android ที่พัฒนาแยกตามแพลตฟอร์ม แต่รวมการทำงานและโครงสร้างไว้ใน Workspace เดียว</p>
+<div class="cy-hero-actions"><a href="platforms.html" class="cy-btn cy-btn-primary"><i class="fa-solid fa-compass" aria-hidden="true"></i> สำรวจแพลตฟอร์ม <i class="fa-solid fa-arrow-right cy-arrow" aria-hidden="true"></i></a><a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" class="cy-btn cy-btn-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> ดู Source Code</a></div>
+<div class="cy-hero-meta"><span><strong>Desktop</strong> + <strong>Android</strong></span><span class="cy-meta-divider"></span><span>One Workspace</span><span class="cy-meta-divider"></span><span>Open Development</span></div></div>
+<div class="cy-hero-art" aria-label="โลโก้ CyoriaSMP"><div class="cy-hero-art-inner"><img src="https://cyoriasmp.com/Cyoria_SMP.webp" alt="CyoriaSMP" width="320" height="320" fetchpriority="high" class="cy-hero-logo"></div><div class="cy-art-caption"><span class="cy-art-signal"></span> CYORIASMP CLIENT <span>DESKTOP / ANDROID</span></div></div>
+</section>
+<div class="cy-highlights" aria-label="จุดเด่น"><div class="cy-highlight"><i class="fa-solid fa-layer-group"></i><div><strong>Unified Workspace</strong><span>รวม Desktop, Mobile และ Shared</span></div></div><div class="cy-highlight"><i class="fa-solid fa-laptop-mobile"></i><div><strong>Multi-platform</strong><span>พัฒนาสำหรับ Desktop และ Android</span></div></div><div class="cy-highlight"><i class="fa-brands fa-github"></i><div><strong>Open Development</strong><span>ติดตาม Source Code ได้โดยตรง</span></div></div></div>
+<section class="cy-section" aria-labelledby="explore-title"><div class="cy-section-heading"><div><span class="cy-eyebrow"><span class="cy-section-number">01</span> EXPLORE THE PROJECT</span><h2 id="explore-title">เลือกดูแต่ละส่วนของ<br><span>CyoriaLauncher</span></h2><p>แยกเนื้อหาเป็นหน้าเฉพาะ เพื่อให้ค้นหาข้อมูลแพลตฟอร์มและรายละเอียดการพัฒนาได้ง่ายขึ้น</p></div></div>
+<div class="client-card-grid">
+<a class="client-tile" href="platforms.html"><div class="tile-top"><span class="tile-icon"><i class="fa-solid fa-desktop"></i></span><span class="tile-index">01 / PLATFORMS</span></div><h3>แพลตฟอร์ม</h3><p>รายละเอียด Launcher สำหรับ Desktop และ Android พร้อมสถานะการพัฒนาแยกตามแพลตฟอร์ม</p><span class="tile-link">ดูแพลตฟอร์ม <i class="fa-solid fa-arrow-right"></i></span></a>
+<a class="client-tile" href="architecture.html"><div class="tile-top"><span class="tile-icon"><i class="fa-solid fa-diagram-project"></i></span><span class="tile-index">02 / ARCHITECTURE</span></div><h3>โครงสร้างโปรเจกต์</h3><p>ทำความเข้าใจ Workspace และการแบ่งโค้ดระหว่าง Desktop, Mobile และ Shared</p><span class="tile-link">ดูโครงสร้าง <i class="fa-solid fa-arrow-right"></i></span></a>
+<a class="client-tile" href="development.html"><div class="tile-top"><span class="tile-icon"><i class="fa-solid fa-code-branch"></i></span><span class="tile-index">03 / DEVELOPMENT</span></div><h3>ความคืบหน้า</h3><p>สถานะโปรเจกต์ ช่องทางติดตาม และข้อมูลการเผยแพร่จาก Repository ทางการ</p><span class="tile-link">ดูความคืบหน้า <i class="fa-solid fa-arrow-right"></i></span></a>
+</div></section>
+<section class="cy-section"><div class="client-feature-panel"><div><span class="cy-eyebrow"><span class="cy-section-number">04</span> BUILT BY CYORIASMP TEAM</span><h2>Client Project ที่พัฒนาต่อได้อย่างอิสระ</h2><p>บริการ Minecraft Server ของ CyoriaSMP ปิดให้บริการแล้ว แต่การพัฒนา Client และ Launcher ยังคงเป็นโปรเจกต์แยก สามารถติดตามโค้ดและการเปลี่ยนแปลงได้บน GitHub</p><div class="client-next-links"><a href="development.html">สถานะการพัฒนา <i class="fa-solid fa-arrow-right"></i></a><a href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div><div class="panel-mark"><img src="https://cyoriasmp.com/Cyoria_SMP.webp" alt="CyoriaSMP"></div></div></section>
+</main><footer class="footer"><div class="footer-container">
+<div class="footer-info"><h2>CyoriaSMP</h2><p>CyoriaLauncher — Minecraft Launcher project สำหรับ Desktop และ Android ภายใต้ CyoriaSMP Team แยกการพัฒนา Client ออกจากบริการ Minecraft Server</p>
+<div class="home-footer-links"><a href="index.html">หน้าหลัก</a><a href="platforms.html">แพลตฟอร์ม</a><a href="architecture.html">โครงสร้าง</a><a href="development.html">การพัฒนา</a><a href="faq.html">FAQ</a></div>
+<div class="social-links"><a href="https://discord.cyoriasmp.com" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fa-brands fa-discord"></i></a><a href="https://github.com/CyoriaSMP-Team" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></div></div>
+<div class="server-ip"><a class="ip-box" href="https://github.com/CyoriaSMP-Team/CyoriaLauncher" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span style="text-align:left;"><span style="display:block;font-family:monospace;font-size:1rem;font-weight:700;">CyoriaLauncher</span><span style="display:block;font-size:.65rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;">Official Client Project</span></span></a><p class="copyright">© 2026 CyoriaSMP • <span>Cytech Team</span></p><p class="disclaimer">Minecraft is a trademark of Mojang Studios. This project is not affiliated with Mojang or Microsoft.</p></div>
+</div></footer></body></html>
