@@ -49,6 +49,6 @@
 .client-next-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .client-next-links a{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid rgba(255,255,255,.13);border-radius:10px;color:#c7c9d6;font-size:12px;font-weight:700}
 .client-next-links a:hover{border-color:var(--accent-border);color:#fff;background:var(--accent-muted)}
-.client-page-main .footer{margin-top:0}
+.client-page-main + .footer{margin-top:0;padding-top:16px}
 @media(max-width:900px){.client-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.client-code-layout{grid-template-columns:1fr}.client-feature-panel{grid-template-columns:1fr}.client-feature-panel .panel-mark{min-height:120px}}
 @media(max-width:600px){.client-page-main{padding-top:105px}.client-page-intro{padding:25px 21px;border-radius:16px}.client-page-intro h1{font-size:clamp(32px,9vw,44px);line-height:1.46;letter-spacing:-.025em}.client-card-grid,.client-card-grid.two{grid-template-columns:1fr}.client-tile{min-height:190px}.client-section-head{align-items:start}.client-page-intro .client-breadcrumb{margin-top:17px}}
