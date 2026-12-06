@@ -34,6 +34,17 @@
     closeMenu();
   });
 
+  // FAQ accordion: keep only one answer expanded at a time.
+  const faqItems = [...document.querySelectorAll('.client-faq details')];
+  faqItems.forEach(item => {
+    item.addEventListener('toggle', () => {
+      if (!item.open) return;
+      faqItems.forEach(other => {
+        if (other !== item) other.open = false;
+      });
+    });
+  });
+
   const currentPage = document.body.dataset.page || 'home';
   navLinks.forEach(link => {
     const active = link.dataset.page === currentPage;
